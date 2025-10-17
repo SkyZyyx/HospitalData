@@ -1,0 +1,11 @@
+PatientID,Age,Sex,BloodPressure,Cholesterol,Diagnosis
+1,25,M,120/80,200,Healthy
+2,30,F,130/85,220,Hypertension
+3,45,M,140/90,250,Diabetes
+4,50,F,125/75,180,Healthy
+5,35,M,135/85,240,Hypertension
+6,28,F,115/70,190,Healthy
+7,55,M,150/95,260,Heart Disease
+8,40,F,128/82,210,Healthy
+9,60,M,145/92,270,Diabetes
+10,32,F,122/78,195,Healthy
